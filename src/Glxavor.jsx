@@ -92,9 +92,12 @@ function Glxavor() {
                 </div>
                 <br /><br />
                 <div className="bg-[#3d3d46] w-[70vw] h-[60vh] rounded-[10px]">
-                    <div>
+                    <div className="flex justify-between p-[20px]">
                         <h1 className="text-white text-[30px]"><b>Գնել առաքումով</b></h1>
                         <button className="text-white text-[20px] bg-gray-500 w-[180px] p-[10px] rounded-[30px] hover:bg-white hover:text-black transition duration-300">Տեսնել բոլորը</button>
+                    </div>
+                    <div>
+                        <p>List-ի վաճառողներից՝ առաքմամբ մինչև ձեր դուռ։</p>
                     </div>
                 </div>
             </main>
