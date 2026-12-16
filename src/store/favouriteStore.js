@@ -1,6 +1,6 @@
-import { create } from "zustand"
-import { persist } from "zustand/middleware"
-import Favourite from "../Favourite"
+import { create } from "zustand";
+import { persist } from "zustand/middleware";
+
 const Add = create(
     persist(
         (set) => ({
@@ -10,18 +10,21 @@ const Add = create(
                 set((state) => {
                     const exists = state.favourites.some(
                         (item) => item.id === product.id
-                    )
+                    );
+
                     return {
                         favourites: exists
                             ? state.favourites.filter(
                                 (item) => item.id !== product.id
                             )
                             : [...state.favourites, product]
-                    }
+                    };
                 })
-        }), {
-        name: "favourites-storage"
-    }
+        }),
+        {
+            name: "favourites-storage"
+        }
     )
-)
-export default Add
+);
+
+export default Add;
