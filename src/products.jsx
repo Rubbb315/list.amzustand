@@ -11,6 +11,21 @@ function Products() {
             image: "https://img.list.am/f/743/104881743.webp",
             price: "310,000֏",
             title: "HP OMEN 25L խաղային համակարգիչ, Ryzen 7..."
+        },
+        {
+            id: 3,
+            image: "https://img.list.am/f/461/98763461.webp",
+            price: "850 ֏",
+            title: "1m~50m Cable UTP FTP Cat5e Patch Cord"
+        },
+        {
+            id: 4,
+            image: "https://img.list.am/f/002/104374002.webp",
+            price: "250,000 ֏",
+            title: "Շլագբաում (արգելափակոց) վաճառք և տեղադրում"
+        },
+        {
+            
         }
     ];
 
