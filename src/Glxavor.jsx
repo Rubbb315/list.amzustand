@@ -101,8 +101,8 @@ function Glxavor() {
                         <div>
                             <div className="relative w-[210px]">
                                 <img className="w-full h-[180px] object-cover rounded-[10px]" src="https://img.list.am/r/063/101922063.webp" alt="" />
-                                <button>
-                                    <i className="fa fa-heart text-white border-[2px] border-black p-[10px] rounded-[10px]"></i>
+                                <button className="absolute top-[15px] right-[15px] bg-white w-[35px] h-[35px] rounded-[30px] border-[2px] flex items-center justify-center">
+                                    <i className="fa fa-heart text-black p-[10px]"></i>
                                 </button>
                             </div>
                             <div>
