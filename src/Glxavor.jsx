@@ -99,12 +99,13 @@ function Glxavor() {
                     <div>
                         <p className="text-white">List-ի վաճառողներից՝ առաքմամբ մինչև ձեր դուռ։</p>
                         <div>
-                            <div className="relative w-[210px]">
+                            <div className="relative w-[210px] flex flex-col gap-[10px]">
                                 <img className="w-full h-[180px] object-cover rounded-[10px]" src="https://img.list.am/r/063/101922063.webp" alt="" />
                                 <button className="absolute top-[15px] right-[15px] bg-white w-[35px] h-[35px] rounded-[30px] border-[2px] flex items-center justify-center">
                                     <i className="fa fa-heart text-black p-[10px]"></i>
                                 </button>
                                 <p className="text-white text-[20px]"><b>3,100֏</b></p>
+                                <p className="text-white text-[15px] "><b>Ջրահեռացման առվակ <br /> պլաստիկե ցանցով, անձրեվատար Gidrolic</b></p>
                             </div>
                             <div>
 
