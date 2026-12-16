@@ -1,6 +1,15 @@
 import { Link } from "react-router-dom";
 import useFavoriteStore from "./store/favoriteStore";
 
+function Card() {
+    const product = {
+        id: 1,
+        image: "https://img.list.am/r/063/101922063.webp",
+        price: "3,100֏",
+        title: "Ջրահեռացման առվակ պլաստիկե ցանցով"
+    }
+}
+
 function Glxavor() {
     return (
         <>
