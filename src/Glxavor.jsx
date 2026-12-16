@@ -106,6 +106,8 @@ function Glxavor() {
                         </div>
                     </div>
                 </div>
+                <br /><br />
+                
             </main>
         </>
     )
