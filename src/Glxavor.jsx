@@ -97,7 +97,24 @@ function Glxavor() {
                         <button className="text-white text-[20px] bg-gray-500 w-[180px] p-[10px] rounded-[30px] hover:bg-white hover:text-black transition duration-300">Տեսնել բոլորը</button>
                     </div>
                     <div>
-                        <p>List-ի վաճառողներից՝ առաքմամբ մինչև ձեր դուռ։</p>
+                        <p className="text-white">List-ի վաճառողներից՝ առաքմամբ մինչև ձեր դուռ։</p>
+                        <div>
+                            <div>
+
+                            </div>
+                            <div>
+
+                            </div>
+                            <div>
+
+                            </div>
+                            <div>
+
+                            </div>
+                            <div>
+                                
+                            </div>
+                        </div>
                     </div>
                 </div>
             </main>
