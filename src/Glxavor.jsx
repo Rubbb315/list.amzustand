@@ -8,6 +8,17 @@ function Card() {
         price: "3,100֏",
         title: "Ջրահեռացման առվակ պլաստիկե ցանցով"
     }
+    const toggleFavourite = Add(
+        (state) => state.toggleFavourite
+    )
+
+    const favourites = Add(
+        (state) => state.favourites
+    )
+
+    const isFavourite = favourites.some(
+        (item) => item.id === product.id
+    )
 }
 
 function Glxavor() {
