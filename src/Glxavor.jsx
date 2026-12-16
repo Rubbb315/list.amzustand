@@ -92,7 +92,8 @@ function Glxavor() {
                 </div>
                 <br /><br />
                     <div className="bg-[#3d3d46] w-[70vw] h-[60vh] rounded-[10px]">
-                        <h1>Գնել առաքումով</h1>
+                        <h1 className="text-white text-[30px]"><b>Գնել առաքումով</b></h1>
+                        <button>Տեսնել բոլորը</button>
                     </div>
             </main>
         </>
