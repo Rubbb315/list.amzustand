@@ -20,7 +20,7 @@ function Glxavor() {
                 </div>
             </header>
             <br />
-            <main className="">
+            <main className="flex flex-col justify-center w-full">
                 <div className="flex justify-around w-full items-center">
                     <div className="flex gap-[10px] justify-start">
                         <img className="w-[70px] rounded-[60px]" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlZpPuH2-DjzYjNqNBKu-dKUs6dI3PkhiiDNixAckyDg&s=10" alt="" />
