@@ -99,8 +99,11 @@ function Glxavor() {
                     <div>
                         <p className="text-white">List-ի վաճառողներից՝ առաքմամբ մինչև ձեր դուռ։</p>
                         <div>
-                            <div>
-
+                            <div className="relative w-[210px]">
+                                <img className="w-full h-[180px] object-cover rounded-[10px]" src="https://img.list.am/r/063/101922063.webp" alt="" />
+                                <button>
+                                    <i className="fa fa-heart"></i>
+                                </button>
                             </div>
                             <div>
 
@@ -112,7 +115,7 @@ function Glxavor() {
 
                             </div>
                             <div>
-                                
+
                             </div>
                         </div>
                     </div>
