@@ -1,4 +1,4 @@
-import Add from "./store/favouriteStore";
+import Add from "../store/favouriteStore";
 
 function Card() {
     const product = {

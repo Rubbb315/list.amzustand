@@ -39,7 +39,7 @@ function Glxavor() {
                 <br />
                 <div className="flex gap-[10px] justify-center">
                     <button className="bg-gray-200 text-blue-500 flex gap-[10px] items-center p-[15px] rounded-[10px]">
-                        <i class="fa fa-reorder"></i>
+                        <i className="fa fa-reorder"></i>
                         Բաժիններ
                     </button>
                     <input className="bg-gray-200 w-[70vw] p-[15px] rounded-[10px] border border-gray-200" type="text" placeholder="Որոնում" />
@@ -99,12 +99,12 @@ function Glxavor() {
                     </div>
                     <div>
                         <p className="text-white">List-ի վաճառողներից՝ առաքմամբ մինչև ձեր դուռ։</p>
-                        <div>
+                        <div className="flex gap-[10px]">
                             <div className="flex gap-[20px]">
                                 <Card />
                             </div>
                             <div>
-                                <img src="" alt="" />
+                                <Card />
                             </div>
                             <div>
 
