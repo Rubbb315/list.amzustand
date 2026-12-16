@@ -108,7 +108,7 @@ function Glxavor() {
                                 <p className="text-white text-[15px] hover:underline"><b>Ջրահեռացման առվակ <br /> պլաստիկե ցանցով, անձրեվատար Gidrolic</b></p>
                             </div>
                             <div>
-
+                                <img src="" alt="" />
                             </div>
                             <div>
 
