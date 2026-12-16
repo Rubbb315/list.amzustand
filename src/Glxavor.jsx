@@ -105,7 +105,7 @@ function Glxavor() {
                                     <i className="fa fa-heart text-black p-[10px]"></i>
                                 </button>
                                 <p className="text-white text-[20px]"><b>3,100֏</b></p>
-                                <p className="text-white text-[15px] "><b>Ջրահեռացման առվակ <br /> պլաստիկե ցանցով, անձրեվատար Gidrolic</b></p>
+                                <p className="text-white text-[15px] hover:underline"><b>Ջրահեռացման առվակ <br /> պլաստիկե ցանցով, անձրեվատար Gidrolic</b></p>
                             </div>
                             <div>
 
