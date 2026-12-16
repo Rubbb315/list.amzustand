@@ -104,7 +104,7 @@ function Glxavor() {
                                 <button className="absolute top-[15px] right-[15px] bg-white w-[35px] h-[35px] rounded-[30px] border-[2px] flex items-center justify-center">
                                     <i className="fa fa-heart text-black p-[10px]"></i>
                                 </button>
-                                <p className="text-white text-bold">3,100֏</p>
+                                <p className="text-white text-[20px]"><b>3,100֏</b></p>
                             </div>
                             <div>
 
