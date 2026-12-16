@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import useFavoriteStore from "./store/favoriteStore";
 
 function Glxavor() {
     return (
