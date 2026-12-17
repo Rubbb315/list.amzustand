@@ -60,6 +60,9 @@ function Products() {
             image:"https://img.list.am/f/954/104818954.webp",
             price: "$16,950",
             title: "Kia Stinger, 2.0 լ, 2018 թ."
+        },{
+            id:12,
+            
         }
     ];
 
