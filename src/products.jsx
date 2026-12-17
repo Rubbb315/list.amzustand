@@ -57,11 +57,12 @@ function Products() {
             title: "Lexus ES, 3.5 լ, 2009 թ., գազ"
         }, {
             id: 11,
-            image:"https://img.list.am/f/954/104818954.webp",
+            image: "https://img.list.am/f/954/104818954.webp",
             price: "$16,950",
             title: "Kia Stinger, 2.0 լ, 2018 թ."
-        },{
-            id:12,
+        }, {
+            id: 12,
+            image: "https://img.list.am/f/325/100071325.webp",
             
         }
     ];
