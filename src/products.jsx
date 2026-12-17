@@ -82,7 +82,8 @@ function Products() {
             title: "BMW 5 Series, 2.0 լ, լիաքարշ, 2015 թ."
         }, {
             id:16,
-            image: ""
+            image: "https://img.list.am/f/585/104972585.webp",
+            price: "$8,000",
         }
     ];
 
