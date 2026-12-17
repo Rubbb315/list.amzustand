@@ -45,11 +45,16 @@ function Products() {
             image: "https://img.list.am/f/827/98183827.webp",
             price: "$67,500",
             title: "BMW X6, 3.0 լ, լիաքարշ, 2021 թ."
-        },{
-            id:9,
+        }, {
+            id: 9,
             image: "https://img.list.am/f/427/104974427.webp",
-            price:"$11,800",
-            title:"Kia Forte, 2.0 լ, 2020 թ."
+            price: "$11,800",
+            title: "Kia Forte, 2.0 լ, 2020 թ."
+        }, {
+            id: 10,
+            image: "https://img.list.am/f/834/104908834.webp",
+            price: "$10,500",
+            title: "Lexus ES, 3.5 լ, 2009 թ., գազ"
         }
     ];
 
