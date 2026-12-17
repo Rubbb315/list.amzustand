@@ -101,7 +101,7 @@ function Glxavor() {
                         <p className="text-white text-center">List-ի վաճառողներից՝ առաքմամբ մինչև ձեր դուռ։</p>
                         <div className="flex gap-[10px] justify-center">
                             <div className="flex gap-[20px]">
-                                <Card />
+                                <Card start={0} end={5} />
                             </div>
                         </div>
                     </div>
@@ -110,8 +110,8 @@ function Glxavor() {
                 <div>
                     <h1 className="text-[30px] text-bold">Վազքով մեքենաներ</h1>
                 </div>
-                <div>
-                    
+                <div className="flex gap-[20px]">
+                    <Card start={5} end={10}/>
                 </div>
             </main>
         </>

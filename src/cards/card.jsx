@@ -1,18 +1,13 @@
 import Add from "../store/favouriteStore";
-import Products from "../products";
+import Products from "../Products";
 
-function Card() {
-    const toggleFavourite = Add(
-        (state) => state.toggleFavourite
-    );
-
-    const favourites = Add(
-        (state) => state.favourites
-    );
+function Card({ start, end }) {
+    const toggleFavourite = Add((state) => state.toggleFavourite);
+    const favourites = Add((state) => state.favourites);
 
     return (
         <div className="flex gap-[20px]">
-            {Products().map((product) => {
+            {Products().slice(start, end).map((product) => {
                 const isFavourite = favourites.some(
                     (item) => item.id === product.id
                 );
