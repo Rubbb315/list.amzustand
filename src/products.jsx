@@ -93,7 +93,7 @@ function Products() {
         },{
             id:18,
             image: "https://img.list.am/f/521/104924521.webp",
-            
+            price: "$16,000"
         }
     ];
 
