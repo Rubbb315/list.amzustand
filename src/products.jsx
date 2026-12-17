@@ -46,7 +46,9 @@ function Products() {
             price: "$67,500",
             title: "BMW X6, 3.0 լ, լիաքարշ, 2021 թ."
         },{
-            
+            id:9,
+            image: "https://img.list.am/f/427/104974427.webp",
+            price:"$11,800"
         }
     ];
 
