@@ -2,7 +2,7 @@ import Add from "./store/favouriteStore";
 
 function Favourite() {
     const favourites = Add((state) => state.favourites);
-
+    
     return (
         <>
             <header className="bg-black w-full h-[5.5vh] flex justify-center gap-[200px]">

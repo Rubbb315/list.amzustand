@@ -1,13 +1,18 @@
 import Add from "../store/favouriteStore";
-import Products from "../Products";
+import Products from "../products";
 
 function Card({ start, end }) {
+    const allProducts = Products();
     const toggleFavourite = Add((state) => state.toggleFavourite);
     const favourites = Add((state) => state.favourites);
 
+    console.log("Ընդհանուր քանակ:", allProducts.length);
+
     return (
         <div className="flex gap-[20px]">
-            {Products().slice(start, end).map((product) => {
+            {allProducts.slice(start, end).map((product) => {
+                console.log("Նկարվում է:", product.id, product.title);
+
                 const isFavourite = favourites.some(
                     (item) => item.id === product.id
                 );
@@ -27,11 +32,11 @@ function Card({ start, end }) {
                             <i className={`fa fa-heart ${isFavourite ? "text-red-500" : "text-black"}`}></i>
                         </button>
 
-                        <p className="text-white text-[20px]">
+                        <p className={`${product.id > 5 ? "text-black" : "text-white"} text-[20px]`}>
                             <b>{product.price}</b>
                         </p>
 
-                        <p className="text-white text-[15px] hover:underline">
+                        <p className={`${product.id > 5 ? "text-black" : "text-white"} text-[15px] hover:underline`}>
                             <b>{product.title}</b>
                         </p>
                     </div>
