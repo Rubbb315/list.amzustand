@@ -119,7 +119,7 @@ function Glxavor() {
                         <Card start={10} end={15} />
                     </div>
                     <div className="flex gap-[20px]">
-                        <Card start={10} end={15} />
+                        <Card start={15} end={20} />
                     </div>
                 </div>
             </main>
