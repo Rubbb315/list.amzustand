@@ -36,10 +36,12 @@ function Products() {
             price: "$12,500$",
             title: "Kia K5, 1.6 լ, 2020 թ."
         }, {
-            id:7,
-            image:"https://img.list.am/f/194/104630194.webp",
+            id: 7,
+            image: "https://img.list.am/f/194/104630194.webp",
             price: "$11,900",
             title: "Mercedes-Benz GL-Class, 5.5 լ, լիաքարշ, 2008 թ., գազ"
+        }, {
+            id:8,
         }
     ];
 
