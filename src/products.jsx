@@ -92,6 +92,8 @@ function Products() {
             title: "Nissan Patrol, 5.6 լ, լիաքարշ, 2016 թ."
         },{
             id:18,
+            image: "https://img.list.am/f/521/104924521.webp",
+            
         }
     ];
 
