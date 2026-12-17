@@ -71,7 +71,8 @@ function Products() {
             price: "$10,800",
             title: "Mercedes-Benz C-Class, 1.8 լ, 2012 թ."
         },{
-            id:14
+            id:14,
+            image:"https://img.list.am/f/323/97796323.webp",
         }
     ];
 
