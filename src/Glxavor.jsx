@@ -108,7 +108,7 @@ function Glxavor() {
                 </div>
                 <br /><br />
                 <div>
-                    
+                    <h1>Վազքով մեքենաներ</h1>
                 </div>
             </main>
         </>
