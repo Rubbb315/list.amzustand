@@ -88,7 +88,8 @@ function Products() {
         },{
             id:17,
             image: "https://img.list.am/f/070/104947070.webp",
-            price: "$43,000"
+            price: "$43,000",
+            title: "Nissan Patrol, 5.6 լ, լիաքարշ, 2016 թ."
         }
     ];
 
