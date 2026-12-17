@@ -75,6 +75,8 @@ function Products() {
             image:"https://img.list.am/f/323/97796323.webp",
             price: "$25,500",
             title: "Buick Envision, 2.0 լ, լիաքարշ, 2023 թ."
+        },{
+            id:15,
         }
     ];
 
