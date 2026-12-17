@@ -66,18 +66,18 @@ function Products() {
             price: "$51,000",
             title: "Mercedes-Benz GLE-Class, 2.0 լ, լիաքարշ, 2022 թ."
         }, {
-            id:13,
+            id: 13,
             image: "https://img.list.am/f/077/103734077.webp",
             price: "$10,800",
             title: "Mercedes-Benz C-Class, 1.8 լ, 2012 թ."
-        },{
-            id:14,
-            image:"https://img.list.am/f/323/97796323.webp",
+        }, {
+            id: 14,
+            image: "https://img.list.am/f/323/97796323.webp",
             price: "$25,500",
             title: "Buick Envision, 2.0 լ, լիաքարշ, 2023 թ."
-        },{
-            id:15,
-            image:"https://img.list.am/f/332/97519332.webp",
+        }, {
+            id: 15,
+            image: "https://img.list.am/f/332/97519332.webp",
             price: "$13,000",
             title: "BMW 5 Series, 2.0 լ, լիաքարշ, 2015 թ."
         }
