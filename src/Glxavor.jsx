@@ -111,11 +111,13 @@ function Glxavor() {
                     <h1 className="text-[30px] text-bold">Վազքով մեքենաներ</h1>
                 </div>
                 <br />
-                <div className="flex gap-[20px] h-full w-full justify-center">
-                    <Card start={5} end={10} />
-                </div>
-                <div className="flex gap-[20px] h-full w-full justify-center">
-                    <Card start={10} end={15} />
+                <div className="">
+                    <div className="flex gap-[20px] h-full w-full">
+                        <Card start={5} end={10} />
+                    </div>
+                    <div className="flex gap-[20px] h-full w-full">
+                        <Card start={10} end={15} />
+                    </div>
                 </div>
             </main>
         </>
