@@ -84,6 +84,7 @@ function Products() {
             id:16,
             image: "https://img.list.am/f/585/104972585.webp",
             price: "$8,000",
+            title: "Land Rover Range Rover, 4.4 լ, լիաքարշ, 2003 թ., գազ"
         }
     ];
 
