@@ -77,6 +77,8 @@ function Products() {
             title: "Buick Envision, 2.0 լ, լիաքարշ, 2023 թ."
         },{
             id:15,
+            image:"https://img.list.am/f/332/97519332.webp",
+            
         }
     ];
 
