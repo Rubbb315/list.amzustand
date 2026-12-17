@@ -67,6 +67,9 @@ function Products() {
             title: "Mercedes-Benz GLE-Class, 2.0 լ, լիաքարշ, 2022 թ."
         }, {
             id:13,
+            image: "https://img.list.am/f/077/103734077.webp",
+            price: "$10,800",
+            
         }
     ];
 
