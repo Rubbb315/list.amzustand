@@ -55,6 +55,10 @@ function Products() {
             image: "https://img.list.am/f/834/104908834.webp",
             price: "$10,500",
             title: "Lexus ES, 3.5 լ, 2009 թ., գազ"
+        }, {
+            id: 11,
+            image:"https://img.list.am/f/954/104818954.webp",
+            
         }
     ];
 
