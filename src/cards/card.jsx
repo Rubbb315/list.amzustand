@@ -6,12 +6,9 @@ function Card({ start, end }) {
     const toggleFavourite = Add((state) => state.toggleFavourite);
     const favourites = Add((state) => state.favourites);
 
-    console.log("Ընդհանուր քանակ:", allProducts.length);
-
     return (
         <div className="flex gap-[20px]">
             {allProducts.slice(start, end).map((product) => {
-                console.log("Նկարվում է:", product.id, product.title);
 
                 const isFavourite = favourites.some(
                     (item) => item.id === product.id

@@ -35,6 +35,8 @@ function Products() {
             image: "https://img.list.am/f/281/104511281.webp",
             price: "$12,500$",
             title: "Kia K5, 1.6 լ, 2020 թ."
+        }, {
+            id:7,
         }
     ];
 
