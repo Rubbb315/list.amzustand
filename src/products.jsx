@@ -48,7 +48,8 @@ function Products() {
         },{
             id:9,
             image: "https://img.list.am/f/427/104974427.webp",
-            price:"$11,800"
+            price:"$11,800",
+            title:"Kia Forte, 2.0 լ, 2020 թ."
         }
     ];
 
