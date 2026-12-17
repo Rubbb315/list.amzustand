@@ -41,7 +41,12 @@ function Products() {
             price: "$11,900",
             title: "Mercedes-Benz GL-Class, 5.5 լ, լիաքարշ, 2008 թ., գազ"
         }, {
-            id:8,
+            id: 8,
+            image: "https://img.list.am/f/827/98183827.webp",
+            price: "$67,500",
+            title: "BMW X6, 3.0 լ, լիաքարշ, 2021 թ."
+        },{
+            
         }
     ];
 
