@@ -6,6 +6,7 @@ function Card({ start, end }) {
     const toggleFavourite = Add((state) => state.toggleFavourite);
     const favourites = Add((state) => state.favourites);
 
+
     return (
         <div className="flex gap-[20px]">
             {allProducts.slice(start, end).map((product) => {

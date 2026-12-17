@@ -122,6 +122,46 @@ function Glxavor() {
                         <Card start={15} end={20} />
                     </div>
                 </div>
+                <br />
+                <div>
+                    <h1 className="text-[30px] text-bold">Նոր մեքենաներ</h1>
+                </div>
+                <br />
+                <div className="flex flex-col gap-[30px] justify-center w-full items-center h-full">
+                    <div className="flex gap-[20px]">
+                        <Card start={20} end={24} />
+                    </div>
+                </div>
+                <br />
+                <div>
+                    <h1 className="text-[30px] text-bold">Ֆինանսներ և հաշվապահություն</h1>
+                </div>
+                <br />
+                <div className="flex flex-col gap-[30px] justify-center w-full items-center h-full">
+                    <div className="flex gap-[20px]">
+                        <Card start={24} end={28} />
+                    </div>
+                </div>
+                <br />
+                <div>
+                    <h1 className="text-[30px] text-bold">Մեխանիկական վերանորոգում</h1>
+                </div>
+                <br />
+                <div className="flex flex-col gap-[30px] justify-center w-full items-center h-full">
+                    <div className="flex gap-[20px]">
+                        <Card start={28} end={32} />
+                    </div>
+                </div>
+                <br />
+                <div>
+                    <h1 className="text-[30px] text-bold">Բնակարանների երկարաժամկետ վարձակալություն</h1>
+                </div>
+                <br />
+                <div className="flex flex-col gap-[30px] justify-center w-full items-center h-full">
+                    <div className="flex gap-[20px]">
+                        <Card start={32} end={37} />
+                    </div>
+                </div>
             </main>
         </>
     )

@@ -23,11 +23,11 @@ function Favourite() {
             </header>
 
             <main className="p-[30px]">
-                <h1 className="text-[30px] font-bold mb-[20px]">
+                <h1 className="text-[30px] text-center font-bold mb-[20px]">
                     Favourites
                 </h1>
 
-                <div className="flex flex-wrap gap-[20px]">
+                <div className="flex justify-center w-full flex-wrap gap-[20px]">
                     {favourites.map((product) => (
                         <div key={product.id} className="w-[210px] flex flex-col gap-[10px]">
                             <img
